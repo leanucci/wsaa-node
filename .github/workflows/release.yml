@@ -10,4 +10,4 @@ permissions:
 
 jobs:
   release:
-    uses: leanucci/workflows/.github/workflows/release-npm.yml@v1
+    uses: leanucci/workflows/.github/workflows/release-npm.yml@v2
